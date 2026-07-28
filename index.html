@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lovescape LLC — Landscaping &amp; Lawn Service | Palmetto Bay, Pinecrest, Cutler Bay</title>
+<meta name="description" content="Lovescape LLC is an owner-run landscaping and lawn service in south Miami-Dade. Mowing, hedge trimming, mulch and planting beds, land clearing and full yard transformations for commercial and residential properties. Free estimates. Call or text 305-515-0985.">
+<meta name="theme-color" content="#F4F5EE">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lovescape LLC — Where we love all our lawns">
+<meta property="og:description" content="Landscaping and lawn service for Palmetto Bay, Pinecrest, Cutler Bay and greater Miami. Commercial and residential. Free estimates.">
+<meta property="og:image" content="assets/work-palm-bed.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="assets/favicon.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+
+<link rel="preload" href="assets/f/Sentient-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/f/Sentient-Italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+
+<script>
+  /* Signals that scripting is live, so the stylesheet may arm the small
+     transform-only entrance shifts. Without this class every [data-rise]
+     block renders in its final position. Nothing is ever gated on opacity. */
+  document.documentElement.className += ' js';
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LandscapingBusiness",
+  "name": "Lovescape LLC",
+  "slogan": "Where we love all our lawns",
+  "description": "Owner-run landscaping and lawn service for commercial and residential properties in south Miami-Dade.",
+  "telephone": "+1-305-515-0985",
+  "founder": { "@type": "Person", "name": "Antonio Iglesias" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Miami", "addressRegion": "FL", "addressCountry": "US" },
+  "areaServed": [
+    { "@type": "Place", "name": "Palmetto Bay, Florida" },
+    { "@type": "Place", "name": "Pinecrest, Florida" },
+    { "@type": "Place", "name": "Cutler Bay, Florida" },
+    { "@type": "Place", "name": "Miami, Florida" }
+  ],
+  "sameAs": ["https://www.instagram.com/lovescapellc"]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#hero">Skip to content</a>
+
+<!-- ================= HEADER =================
+     A HUD, not a bar: it rides over the hero at full height carrying its own
+     scrim, then collapses onto paper once the page has moved. On narrow the
+     logo starts centred and travels to the left gutter as it collapses, while
+     the call and menu controls converge on the right. -->
+<header class="hdr" data-hdr>
+  <div class="hdr__in">
+    <a class="hdr__logo" href="#hero" aria-label="Lovescape LLC — home">
+      <!-- The same file twice: one knocked out white to read over the
+           photograph, one left in brand green for the collapsed paper bar.
+           Cross-faded, so a page that never runs the script still shows the
+           light one over the hero. One request; the second is cached. -->
+      <img class="hdr__lt" src="assets/logo.png" alt="Lovescape — Landscaping &amp; Lawn Service" width="599" height="139">
+      <img class="hdr__dk" src="assets/logo.png" alt="" aria-hidden="true" width="599" height="139">
+    </a>
+
+    <nav class="hdr__nav" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#about">About</a>
+      <a href="#estimate">Free Estimate</a>
+    </nav>
+
+    <a class="act" href="tel:+13055150985">
+      <svg class="act__i" viewBox="0 0 960 960" aria-hidden="true"><use href="#i-phone"></use></svg>
+      <span>305.515.0985</span>
+    </a>
+
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu" data-burger>
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Sits just under the HUD while it rests on the hero, then rises away
+     with it. The footer carries the same credit, so nothing is lost when
+     this one is out of view or the script never runs. -->
+<a class="hdr__credit" href="https://getkellan.com" target="_blank" rel="noopener">Made by Kellan ;)</a>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero">
+  <div class="hero__media">
+    <picture>
+      <!-- The clip was shot vertically on a phone. Stretched across a desktop
+           it only ever looks soft, so wide screens get a still instead and
+           never download the video at all. -->
+      <source media="(min-width:900px)" srcset="assets/hero-wide.jpg" width="2200" height="1254">
+      <img class="hero__still" src="assets/hero.jpg" alt="A Bismarck palm and agave in a freshly cut mulch bed beside a clipped Lovescape lawn" width="1080" height="1920" fetchpriority="high">
+    </picture>
+    <video class="hero__vid" poster="assets/hero.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" data-hero-vid>
+      <source src="assets/hero.mp4" type="video/mp4">
+    </video>
+    <div class="hero__scrim"></div>
+  </div>
+
+  <div class="hero__in">
+    <h1 class="hero__h1">Where we <em>love</em> all our lawns.</h1>
+    <div class="hero__foot">
+      <p class="hero__lede">Landscaping and lawn service across Palmetto&nbsp;Bay, Pinecrest, Cutler&nbsp;Bay and greater Miami. Commercial and residential.</p>
+      <div class="hero__act">
+        <a class="btn" href="tel:+13055150985">
+          <svg class="btn__i" viewBox="0 0 960 960" aria-hidden="true"><use href="#i-phone"></use></svg>
+          <span>Call or text 305.515.0985</span>
+        </a>
+        <p class="hero__note">Free estimates<span class="leafdot" aria-hidden="true"><svg viewBox="0 0 960 960"><use href="#i-leaf"></use></svg></span>No pressure</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MARQUEE ================= -->
+<div class="mq" aria-label="Service areas and what we offer">
+  <div class="mq__track" data-mq>
+    <div class="mq__set">
+      <span class="mq__i">Palmetto Bay</span><span class="mq__d" aria-hidden="true"><svg viewBox="0 0 960 960"><use href="#i-leaf"></use></svg></span>
+      <span class="mq__i">Pinecrest</span><span class="mq__d" aria-hidden="true"><svg viewBox="0 0 960 960"><use href="#i-leaf"></use></svg></span>
+      <span class="mq__i">Cutler Bay</span><span class="mq__d" aria-hidden="true"><svg viewBox="0 0 960 960"><use href="#i-leaf"></use></svg></span>
+      <span class="mq__i">Greater Miami</span><span class="mq__d" aria-hidden="true"><svg viewBox="0 0 960 960"><use href="#i-leaf"></use></svg></span>
+      <span class="mq__i">Commercial &amp; residential</span><span class="mq__d" aria-hidden="true"><svg viewBox="0 0 960 960"><use href="#i-leaf"></use></svg></span>
+      <span class="mq__i">Free estimates</span><span class="mq__d" aria-hidden="true"><svg viewBox="0 0 960 960"><use href="#i-leaf"></use></svg></span>
+    </div>
+    <div class="mq__set" aria-hidden="true">
+      <span class="mq__i">Palmetto Bay</span><span class="mq__d"><svg viewBox="0 0 960 960"><use href="#i-leaf"></use></svg></span>
+      <span class="mq__i">Pinecrest</span><span class="mq__d"><svg viewBox="0 0 960 960"><use href="#i-leaf"></use></svg></span>
+      <span class="mq__i">Cutler Bay</span><span class="mq__d"><svg viewBox="0 0 960 960"><use href="#i-leaf"></use></svg></span>
+      <span class="mq__i">Greater Miami</span><span class="mq__d"><svg viewBox="0 0 960 960"><use href="#i-leaf"></use></svg></span>
+      <span class="mq__i">Commercial &amp; residential</span><span class="mq__d"><svg viewBox="0 0 960 960"><use href="#i-leaf"></use></svg></span>
+      <span class="mq__i">Free estimates</span><span class="mq__d"><svg viewBox="0 0 960 960"><use href="#i-leaf"></use></svg></span>
+    </div>
+  </div>
+</div>
+
+<!-- ================= SERVICES ================= -->
+<section class="sec sec--stone" id="services">
+  <div class="wrap svc__head" data-rise>
+    <h2 class="h2 svc__h">Six things we do, and do properly.</h2>
+    <p class="svc__sub">Swipe through. Every photo behind them is one of our own jobs.</p>
+  </div>
+
+  <!-- Cards are duplicated so the rail can drift forever with no visible seam. -->
+  <div class="rail" data-rail="svc" data-drift="1" data-count="6">
+    <article class="tile">
+      <img src="assets/work-front-cut.jpg" alt="A front lawn freshly cut in straight passes with royal palms behind it" width="1080" height="1440" loading="lazy" decoding="async">
+      <div class="tile__scrim"></div>
+      <div class="tile__txt">
+        <svg class="tile__i" viewBox="0 0 960 960" aria-hidden="true"><use href="#i-grass"></use></svg>
+        <h3>Lawn Maintenance</h3>
+        <p>Mowing, edging and blowing on a schedule that keeps St. Augustine thick and even all season.</p>
+      </div>
+    </article>
+    <article class="tile">
+      <img src="assets/work-hedge-pool.jpg" alt="A tall ficus hedge wall clipped square along the back of a pool deck" width="1080" height="1440" loading="lazy" decoding="async">
+      <div class="tile__scrim"></div>
+      <div class="tile__txt">
+        <svg class="tile__i" viewBox="0 0 960 960" aria-hidden="true"><use href="#i-cut"></use></svg>
+        <h3>Hedge Trimming</h3>
+        <p>Ficus, clusia and areca cut back to a straight line and a flat face, then cleaned up behind us.</p>
+      </div>
+    </article>
+    <article class="tile">
+      <img src="assets/work-palm-bed.jpg" alt="A Bismarck palm and agave set into a freshly cut mulch bed" width="1080" height="1440" loading="lazy" decoding="async">
+      <div class="tile__scrim"></div>
+      <div class="tile__txt">
+        <svg class="tile__i" viewBox="0 0 960 960" aria-hidden="true"><use href="#i-florist"></use></svg>
+        <h3>Mulch &amp; Planting Beds</h3>
+        <p>Fresh beds cut with a clean crisp edge, weeded, planted and topped with dark mulch.</p>
+      </div>
+    </article>
+    <article class="tile">
+      <img src="assets/work-oak-shade.jpg" alt="A live oak hung with Spanish moss lifted clear of a cut lawn" width="1080" height="1440" loading="lazy" decoding="async">
+      <div class="tile__scrim"></div>
+      <div class="tile__txt">
+        <svg class="tile__i" viewBox="0 0 960 960" aria-hidden="true"><use href="#i-tree"></use></svg>
+        <h3>Palm &amp; Tree Trimming</h3>
+        <p>Palms skinned and shaped, low limbs lifted, dead fronds and seed pods taken away.</p>
+      </div>
+    </article>
+    <article class="tile">
+      <img src="assets/svc-clearing.jpg" alt="A side yard cleared back to a swept paver path along the fence line" width="1080" height="1440" loading="lazy" decoding="async">
+      <div class="tile__scrim"></div>
+      <div class="tile__txt">
+        <svg class="tile__i" viewBox="0 0 960 960" aria-hidden="true"><use href="#i-tractor"></use></svg>
+        <h3>Land Clearing</h3>
+        <p>Overgrowth, brush and old hedge rows removed down to bare ground and hauled off the lot.</p>
+      </div>
+    </article>
+    <article class="tile">
+      <img src="assets/work-corner-lot.jpg" alt="A wide corner lot with the full front lawn cut and every edge cleaned up" width="1080" height="1440" loading="lazy" decoding="async">
+      <div class="tile__scrim"></div>
+      <div class="tile__txt">
+        <svg class="tile__i" viewBox="0 0 960 960" aria-hidden="true"><use href="#i-cottage"></use></svg>
+        <h3>Yard Transformations</h3>
+        <p>A whole property taken from tired to finished: clear, grade, plant, mulch and maintain.</p>
+      </div>
+    </article>
+    <article class="tile" aria-hidden="true">
+      <img src="assets/work-front-cut.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+      <div class="tile__scrim"></div>
+      <div class="tile__txt">
+        <svg class="tile__i" viewBox="0 0 960 960" aria-hidden="true"><use href="#i-grass"></use></svg>
+        <h3>Lawn Maintenance</h3>
+        <p>Mowing, edging and blowing on a schedule that keeps St. Augustine thick and even all season.</p>
+      </div>
+    </article>
+    <article class="tile" aria-hidden="true">
+      <img src="assets/work-hedge-pool.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+      <div class="tile__scrim"></div>
+      <div class="tile__txt">
+        <svg class="tile__i" viewBox="0 0 960 960" aria-hidden="true"><use href="#i-cut"></use></svg>
+        <h3>Hedge Trimming</h3>
+        <p>Ficus, clusia and areca cut back to a straight line and a flat face, then cleaned up behind us.</p>
+      </div>
+    </article>
+    <article class="tile" aria-hidden="true">
+      <img src="assets/work-palm-bed.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+      <div class="tile__scrim"></div>
+      <div class="tile__txt">
+        <svg class="tile__i" viewBox="0 0 960 960" aria-hidden="true"><use href="#i-florist"></use></svg>
+        <h3>Mulch &amp; Planting Beds</h3>
+        <p>Fresh beds cut with a clean crisp edge, weeded, planted and topped with dark mulch.</p>
+      </div>
+    </article>
+    <article class="tile" aria-hidden="true">
+      <img src="assets/work-oak-shade.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+      <div class="tile__scrim"></div>
+      <div class="tile__txt">
+        <svg class="tile__i" viewBox="0 0 960 960" aria-hidden="true"><use href="#i-tree"></use></svg>
+        <h3>Palm &amp; Tree Trimming</h3>
+        <p>Palms skinned and shaped, low limbs lifted, dead fronds and seed pods taken away.</p>
+      </div>
+    </article>
+    <article class="tile" aria-hidden="true">
+      <img src="assets/svc-clearing.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+      <div class="tile__scrim"></div>
+      <div class="tile__txt">
+        <svg class="tile__i" viewBox="0 0 960 960" aria-hidden="true"><use href="#i-tractor"></use></svg>
+        <h3>Land Clearing</h3>
+        <p>Overgrowth, brush and old hedge rows removed down to bare ground and hauled off the lot.</p>
+      </div>
+    </article>
+    <article class="tile" aria-hidden="true">
+      <img src="assets/work-corner-lot.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+      <div class="tile__scrim"></div>
+      <div class="tile__txt">
+        <svg class="tile__i" viewBox="0 0 960 960" aria-hidden="true"><use href="#i-cottage"></use></svg>
+        <h3>Yard Transformations</h3>
+        <p>A whole property taken from tired to finished: clear, grade, plant, mulch and maintain.</p>
+      </div>
+    </article>
+  </div>
+  <div class="dots dots--center" data-dots="svc" aria-hidden="true"></div>
+</section>
+
+<!-- ================= WORK ================= -->
+<section class="sec sec--paper" id="work">
+  <div class="wrap">
+    <div class="wk__head" data-rise>
+      <h2 class="h2">Recent yards.</h2>
+      <p class="wk__sub">Every photo is our own work in south Miami-Dade. Tap any one to see it full size.</p>
+    </div>
+  </div>
+
+  <div class="rail rail--work" data-rail="work" data-drift="-1" data-count="10">
+    <button class="shot" type="button" data-shot="0">
+      <img src="assets/work-palm-bed.jpg" alt="A Bismarck palm and agave set into a freshly cut mulch bed beside a clipped lawn" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Palm and agave bed<span>Cut, planted and mulched</span></span>
+    </button>
+    <button class="shot" type="button" data-shot="1">
+      <img src="assets/work-poolside.jpg" alt="A poolside patio backed by a tall clipped hedge wall with palms overhead" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Poolside hedge wall<span>Trimmed flat and squared</span></span>
+    </button>
+    <button class="shot" type="button" data-shot="2">
+      <img src="assets/work-driveway.jpg" alt="A curved driveway with a crisp edge cut between the asphalt and a manicured front lawn" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Edged driveway line<span>Palmetto Bay</span></span>
+    </button>
+    <button class="shot" type="button" data-shot="3">
+      <img src="assets/work-corner-lot.jpg" alt="A wide corner lot with the full front lawn cut and the sidewalk edges cleaned up" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Corner lot, front to back<span>Commercial schedule</span></span>
+    </button>
+    <button class="shot" type="button" data-shot="4">
+      <img src="assets/work-cactus-dusk.jpg" alt="A front lawn at dusk with a prickly pear set in a dark mulch bed" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Cactus bed at dusk<span>Cutler Bay</span></span>
+    </button>
+    <button class="shot" type="button" data-shot="5">
+      <img src="assets/work-hedge-pool.jpg" alt="A tall ficus hedge wall clipped square along the back of a pool deck" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Back line, squared up<span>Ficus cut to a flat face</span></span>
+    </button>
+    <button class="shot" type="button" data-shot="6">
+      <img src="assets/work-crape-myrtle.jpg" alt="A crape myrtle ringed with fresh dark mulch on a cut back lawn" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Mulch ring and back lawn<span>Pinecrest</span></span>
+    </button>
+    <button class="shot" type="button" data-shot="7">
+      <img src="assets/work-oak-shade.jpg" alt="A shaded front lawn under a live oak hung with Spanish moss, cut clean to the sidewalk" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Under the oaks<span>Cut clean to the walk</span></span>
+    </button>
+    <button class="shot" type="button" data-shot="8">
+      <img src="assets/work-oak-front.jpg" alt="A front yard with a large oak, paver driveway and freshly cut grass" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Front yard, oak and pavers<span>Weekly cut and edge</span></span>
+    </button>
+    <button class="shot" type="button" data-shot="9">
+      <img src="assets/work-front-cut.jpg" alt="A front lawn freshly cut in straight passes with royal palms behind it" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Straight passes<span>Weekly residential</span></span>
+    </button>
+    <button class="shot" type="button" data-shot="0" tabindex="-1" aria-hidden="true">
+      <img src="assets/work-palm-bed.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Palm and agave bed<span>Cut, planted and mulched</span></span>
+    </button>
+    <button class="shot" type="button" data-shot="1" tabindex="-1" aria-hidden="true">
+      <img src="assets/work-poolside.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Poolside hedge wall<span>Trimmed flat and squared</span></span>
+    </button>
+    <button class="shot" type="button" data-shot="2" tabindex="-1" aria-hidden="true">
+      <img src="assets/work-driveway.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Edged driveway line<span>Palmetto Bay</span></span>
+    </button>
+    <button class="shot" type="button" data-shot="3" tabindex="-1" aria-hidden="true">
+      <img src="assets/work-corner-lot.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Corner lot, front to back<span>Commercial schedule</span></span>
+    </button>
+    <button class="shot" type="button" data-shot="4" tabindex="-1" aria-hidden="true">
+      <img src="assets/work-cactus-dusk.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Cactus bed at dusk<span>Cutler Bay</span></span>
+    </button>
+    <button class="shot" type="button" data-shot="5" tabindex="-1" aria-hidden="true">
+      <img src="assets/work-hedge-pool.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Back line, squared up<span>Ficus cut to a flat face</span></span>
+    </button>
+    <button class="shot" type="button" data-shot="6" tabindex="-1" aria-hidden="true">
+      <img src="assets/work-crape-myrtle.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Mulch ring and back lawn<span>Pinecrest</span></span>
+    </button>
+    <button class="shot" type="button" data-shot="7" tabindex="-1" aria-hidden="true">
+      <img src="assets/work-oak-shade.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Under the oaks<span>Cut clean to the walk</span></span>
+    </button>
+    <button class="shot" type="button" data-shot="8" tabindex="-1" aria-hidden="true">
+      <img src="assets/work-oak-front.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Front yard, oak and pavers<span>Weekly cut and edge</span></span>
+    </button>
+    <button class="shot" type="button" data-shot="9" tabindex="-1" aria-hidden="true">
+      <img src="assets/work-front-cut.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
+      <span class="shot__cap">Straight passes<span>Weekly residential</span></span>
+    </button>
+  </div>
+  <div class="dots dots--center" data-dots="work" aria-hidden="true"></div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="sec sec--deep" id="about">
+  <div class="wrap ab">
+    <div class="ab__pic" data-rise>
+      <!-- A finished job, not the trailer. The caption needs a quiet base to
+           sit on, and the sign photo was lettering under lettering. -->
+      <img src="assets/work-hedge-pool.jpg" alt="A clipped hedge line and trimmed lawn running down to a poolside patio on a Lovescape property" width="1440" height="1080" loading="lazy" decoding="async">
+      <div class="ab__cap">
+        <p class="ab__cap-l">Proudly serving</p>
+        <p class="ab__cap-v">South Miami-Dade, Florida</p>
+      </div>
+    </div>
+
+    <div class="ab__txt">
+      <p class="kicker" data-rise>About Lovescape</p>
+      <h2 class="h2 h2--lt" data-rise>The name is not a slogan. It is the standard.</h2>
+      <p class="ab__p" data-rise>Lovescape is run by <strong>Antonio Iglesias</strong>, and the crew that quotes your property is the crew that shows up to work on it. That is the whole reason the work looks the way it does in the photos above: nobody hands the job off.</p>
+      <p class="ab__p" data-rise>We take commercial contracts and residential yards across south Miami-Dade, from a weekly cut to clearing a lot down to bare ground and rebuilding it. Estimates are free, and we will tell you honestly if a job does not need doing yet.</p>
+
+      <dl class="facts" data-rise>
+        <div class="facts__r"><dt>Owner on site</dt><dd>Antonio quotes and works every property</dd></div>
+        <div class="facts__r"><dt>Properties</dt><dd>Commercial and residential</dd></div>
+        <div class="facts__r"><dt>Area</dt><dd>Palmetto Bay, Pinecrest, Cutler Bay, greater Miami</dd></div>
+        <div class="facts__r"><dt>Estimates</dt><dd>Free, by phone, text or Instagram DM</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ESTIMATE ================= -->
+<section class="sec sec--paper sec--est" id="estimate">
+  <div class="wrap">
+    <div class="est__head" data-rise>
+      <h2 class="h2">Tell us about the property.</h2>
+      <p class="est__lede">Send a few details and Antonio gets back to you to set up a walk-through. In a hurry, call or text. That is always fastest.</p>
+    </div>
+
+    <div class="est__grid">
+      <div class="panel" data-rise>
+        <form class="form" data-form novalidate>
+          <div class="form__row">
+            <label class="fld">
+              <span class="fld__l">Name</span>
+              <input type="text" name="name" required autocomplete="name" placeholder="Your name">
+            </label>
+            <label class="fld">
+              <span class="fld__l">Phone</span>
+              <input type="tel" name="phone" required autocomplete="tel" placeholder="305.555.0134">
+            </label>
+          </div>
+          <div class="form__row">
+            <label class="fld">
+              <span class="fld__l">Property</span>
+              <span class="sel">
+                <select name="property">
+                  <option>Residential</option>
+                  <option>Commercial</option>
+                </select>
+                <svg class="sel__i" viewBox="0 0 960 960" aria-hidden="true"><use href="#i-chev"></use></svg>
+              </span>
+            </label>
+            <label class="fld">
+              <span class="fld__l">What do you need?</span>
+              <span class="sel">
+                <select name="service">
+                  <option>Lawn maintenance</option>
+                  <option>Hedge trimming</option>
+                  <option>Mulch &amp; planting beds</option>
+                  <option>Palm &amp; tree trimming</option>
+                  <option>Land clearing</option>
+                  <option>Full yard transformation</option>
+                  <option>Not sure yet</option>
+                </select>
+                <svg class="sel__i" viewBox="0 0 960 960" aria-hidden="true"><use href="#i-chev"></use></svg>
+              </span>
+            </label>
+          </div>
+          <label class="fld">
+            <span class="fld__l">Address or neighborhood</span>
+            <input type="text" name="area" autocomplete="address-level2" placeholder="Palmetto Bay">
+          </label>
+          <label class="fld">
+            <span class="fld__l">Anything else</span>
+            <textarea name="details" rows="3" placeholder="Lot size, how overgrown it is, how often you want it cut"></textarea>
+          </label>
+          <button class="btn btn--block" type="submit"><span>Request my free estimate</span></button>
+          <p class="form__fine">We only use this to get back to you about the estimate.</p>
+        </form>
+
+        <div class="thanks" data-thanks hidden>
+          <svg class="thanks__i" viewBox="0 0 960 960" aria-hidden="true"><use href="#i-check"></use></svg>
+          <p class="thanks__h">Got it, thank you.</p>
+          <p class="thanks__p">Antonio will reach out to set up a walk-through. If you would rather not wait, call or text <a href="tel:+13055150985">305.515.0985</a>.</p>
+          <button class="lnk" type="button" data-reset>Send another</button>
+        </div>
+      </div>
+
+      <aside class="panel panel--info" data-rise>
+        <svg class="info__mark" viewBox="0 0 960 960" aria-hidden="true"><use href="#i-leaf"></use></svg>
+        <p class="info__k">Call or text Antonio</p>
+        <a class="info__tel" href="tel:+13055150985">305.515.0985</a>
+        <p class="info__sub">Fastest way to get on the schedule.</p>
+
+        <dl class="info__list">
+          <div class="info__r">
+            <dt>Instagram</dt>
+            <dd><a href="https://www.instagram.com/lovescapellc" target="_blank" rel="noopener">@lovescapellc</a></dd>
+          </div>
+          <div class="info__r">
+            <dt>Service area</dt>
+            <dd>Palmetto Bay, Pinecrest, Cutler Bay and greater Miami</dd>
+          </div>
+          <div class="info__r">
+            <dt>Properties</dt>
+            <dd>Commercial and residential</dd>
+          </div>
+          <div class="info__r">
+            <dt>Estimates</dt>
+            <dd>Always free</dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__cols">
+      <div class="ft__brand">
+        <p class="ft__tag">Where we love all our lawns.</p>
+        <p class="ft__blurb">Owner-run landscaping and lawn service for commercial and residential properties across south Miami-Dade.</p>
+      </div>
+      <div class="ft__col">
+        <p class="ft__h">Services</p>
+        <a href="#services">Lawn maintenance</a>
+        <a href="#services">Hedge trimming</a>
+        <a href="#services">Mulch &amp; planting beds</a>
+        <a href="#services">Palm &amp; tree trimming</a>
+        <a href="#services">Land clearing</a>
+        <a href="#services">Yard transformations</a>
+      </div>
+      <div class="ft__col">
+        <p class="ft__h">Areas</p>
+        <span>Palmetto Bay</span>
+        <span>Pinecrest</span>
+        <span>Cutler Bay</span>
+        <span>Greater Miami</span>
+      </div>
+      <div class="ft__col">
+        <p class="ft__h">Get in touch</p>
+        <a class="ft__tel" href="tel:+13055150985">305.515.0985</a>
+        <a href="https://www.instagram.com/lovescapellc" target="_blank" rel="noopener">@lovescapellc</a>
+        <a href="#estimate">Request an estimate</a>
+      </div>
+    </div>
+
+    <p class="ft__base"><span>&copy; <span data-year>2026</span> Lovescape LLC</span><span>Commercial &amp; residential &middot; Free estimates</span><a class="ft__by" href="https://getkellan.com" target="_blank" rel="noopener">Made by Kellan ;)</a></p>
+  </div>
+
+  <div class="ft__mark" aria-hidden="true"><span data-wordmark>LOVESCAPE</span></div>
+</footer>
+
+<!-- ================= MOBILE MENU ================= -->
+<div class="mm" id="menu" data-menu hidden>
+  <div class="mm__veil" data-menu-close></div>
+  <div class="mm__sheet" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="mm__top">
+      <img src="assets/logo.png" alt="Lovescape" width="599" height="139">
+      <button class="rnd" type="button" data-menu-close aria-label="Close menu">
+        <svg viewBox="0 0 960 960" aria-hidden="true"><use href="#i-x"></use></svg>
+      </button>
+    </div>
+    <nav class="mm__nav" aria-label="Mobile">
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#about">About</a>
+      <a href="#estimate">Free Estimate</a>
+    </nav>
+    <div class="mm__foot">
+      <a class="btn btn--block" href="tel:+13055150985">
+        <svg class="btn__i" viewBox="0 0 960 960" aria-hidden="true"><use href="#i-phone"></use></svg>
+        <span>Call or text 305.515.0985</span>
+      </a>
+      <a class="mm__ig" href="https://www.instagram.com/lovescapellc" target="_blank" rel="noopener">@lovescapellc</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= LIGHTBOX ================= -->
+<div class="lb" data-lb hidden>
+  <div class="lb__bar">
+    <span class="lb__n" data-lb-count>01 / 08</span>
+    <button class="rnd rnd--lt" type="button" data-lb-close aria-label="Close">
+      <svg viewBox="0 0 960 960" aria-hidden="true"><use href="#i-x"></use></svg>
+    </button>
+  </div>
+  <div class="lb__stage"><img data-lb-img alt=""></div>
+  <div class="lb__ctl">
+    <button class="rnd rnd--lt lb__prev" type="button" data-lb-prev aria-label="Previous photo">
+      <svg viewBox="0 0 960 960" aria-hidden="true"><use href="#i-chev"></use></svg>
+    </button>
+    <p class="lb__cap" data-lb-cap></p>
+    <button class="rnd rnd--lt" type="button" data-lb-next aria-label="Next photo">
+      <svg viewBox="0 0 960 960" aria-hidden="true"><use href="#i-chev"></use></svg>
+    </button>
+  </div>
+</div>
+
+<!-- ================= ICON SET =================
+     Material Symbols Rounded, fill weight (Apache 2.0). Picked for the ones
+     that name the work exactly: grass, scissors, tractor, cottage. Inlined as
+     a sprite so there is no icon font and no network call. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+
+  <!-- Lawn maintenance -->
+  <symbol id="i-grass" viewBox="0 0 960 960"><g transform="translate(0,960)"><path d="M110-160q-13 0-21.5-8.5T80-190q0-13 8.5-21.5T110-220h210q-16-72-62-129.5T151-441q-23-13-20-26t29-13q134 0 227 93t93 227H110Zm430 0q0-42-8-73.5T512-296q40-88 120-136t168-48q26 0 29 13t-20 26q-63 35-109 93.5T640-220h210q13 0 21.5 8.5T880-190q0 13-8.5 21.5T850-160H540Zm-58-193q-14-128 51.5-223.5T704-705q25-8 33.5 4t-9.5 29q-38 36-67.5 82T621-494q-44 21-80 58.5T482-353Zm-61-76q-16-15-35-30t-32-23q3-12 4.5-26.5T360-532q0-55-13-106t-37-97q-13-23-1-31t33 8q45 34 77.5 81T468-573q-18 32-30.5 69.5T421-429Z"/></g></symbol>
+
+  <!-- Hedge trimming -->
+  <symbol id="i-cut" viewBox="0 0 960 960"><g transform="translate(0,960)"><path d="M481-415 364-298q11 17 13.5 33t2.5 35q0 64-43 107T230-80q-64 0-107-43T80-230q0-64 43-107t107-43q18 0 35.5 5t36.5 15l116-116-118-118q-17 8-34.5 11t-35.5 3q-64 0-107-43T80-730q0-64 43-107t107-43q64 0 107 43t43 107q0 19-2.5 36T367-662l468 468q23 23 10.5 51.5T801-114q-9 0-17.5-3.5T768-128L481-415Zm118-112-66-66 235-235q7-7 15.5-10.5T801-842q32 0 43.5 29T834-762L599-527ZM294-666q26-26 26-64t-26-64q-26-26-64-26t-64 26q-26 26-26 64t26 64q26 26 64 26t64-26Zm202.5 203.5Q502-468 502-476t-5.5-13.5Q491-495 483-495t-13.5 5.5Q464-484 464-476t5.5 13.5Q475-457 483-457t13.5-5.5ZM294-166q26-26 26-64t-26-64q-26-26-64-26t-64 26q-26 26-26 64t26 64q26 26 64 26t64-26Z"/></g></symbol>
+
+  <!-- Mulch and planting beds -->
+  <symbol id="i-florist" viewBox="0 0 960 960"><g transform="translate(0,960)"><path d="M480-570q34 0 57-24t23-56q0-34-23-57t-57-23q-32 0-56 23t-24 57q0 32 24 56t56 24Zm-65.5 168.5Q385-423 371-458q-6 0-12.5.5t-12.5.5q-48 0-82-34t-34-82q0-20 8-39.5t23-37.5q-14-18-22-37.5t-8-39.5q0-48 33.5-82t81.5-34q6 0 12.5.5t12.5.5q14-35 43.5-56.5T480-920q36 0 65.5 21.5T589-842q6 0 12.5-.5t12.5-.5q48 0 81.5 34t33.5 82q0 20-7.5 39.5T699-650q14 18 22 37.5t8 39.5q0 48-33.5 82T614-457q-6 0-12.5-.5T589-458q-14 35-43.5 56.5T480-380q-36 0-65.5-21.5ZM480-80q0-123 85.5-225T770-432q14-3 27.5-.5T820-419q10 11 12 24.5t-1 27.5q-26 118-128 202.5T480-80Zm0 0q0-123-85.5-225T190-432q-14-3-27.5-.5T140-419q-10 11-12 25t1 28q26 118 128 202t223 84Z"/></g></symbol>
+
+  <!-- Palm and tree trimming -->
+  <symbol id="i-tree" viewBox="0 0 960 960"><g transform="translate(0,960)"><path d="M423-229H177q-18 0-27-16t2-31l157-227h-37q-18.38 0-27.19-16-8.81-16 2.19-31l208-295q4.57-6.12 11.43-9.56 6.86-3.44 13.71-3.44 6.86 0 13.36 3.5Q500-851 505-845l208 295q11 15 2.19 31T688-503h-36l156 227q11 15 2 31t-27 16H538v119q0 12.75-8.5 21.37Q521-80 508.48-80h-55.96Q440-80 431.5-88.63 423-97.25 423-110v-119Z"/></g></symbol>
+
+  <!-- Land clearing -->
+  <symbol id="i-tractor" viewBox="0 0 960 960"><g transform="translate(0,960)"><path d="M228-160q-78.02 0-133.01-55.61Q40-271.21 40-350.11 40-429 95.61-484.5q55.6-55.5 134.5-55.5 78.89 0 134.39 55.61 55.5 55.6 55.5 134.5 0 78.89-56.16 134.39Q307.68-160 228-160Zm2.12-120q-29.12 0-49.62-20.38-20.5-20.38-20.5-49.5t20.38-49.62q20.38-20.5 49.5-20.5t49.62 20.38q20.5 20.38 20.5 49.5t-20.38 49.62q-20.38 20.5-49.5 20.5ZM785.5-160q-56.5 0-96-38.66Q650-237.31 650-292q0-57.17 40.41-97.59Q730.83-430 788-430q54.69 0 93.34 39.54Q920-350.93 920-295q0 57-39 96t-95.5 39ZM145-599q-11.48 0-19.24-9-7.76-9-7.76-21t7.76-21q7.76-9 19.24-9h149q25.16 0 43.08 17.5Q355-624 360-599H145Zm177 341.12q38-37.88 38-92T322.12-442q-37.88-38-92-38T138-442.12q-38 37.88-38 92T137.88-258q37.88 38 92 38T322-257.88Zm516 16.06q22-21.83 22-53Q860-326 838.18-348q-21.83-22-53-22Q754-370 732-348.18q-22 21.83-22 53Q710-264 731.82-242q21.83 22 53 22Q816-220 838-241.82ZM448-320h174q15-63 63.5-100T791-457q20.27 0 40.14 5Q851-447 870-436v-223q0-24.75-17.62-42.38Q834.75-719 810-719H538l-49-49 53-53q4-3.82 4-8.91t-3.86-9.09q-3.85-4-9-4-5.14 0-9.14 4L401-716q-4 4-4 9.5t3.86 9.5q3.85 4 9 4 5.14 0 9.14-4l52-52 49 47.64V-597q0 41.66-28.5 71.33T421-496h-26q30 32 43.5 73.5T450-337q0 5-.5 8.5T448-320Z"/></g></symbol>
+
+  <!-- Yard transformations -->
+  <symbol id="i-cottage" viewBox="0 0 960 960"><g transform="translate(0,960)"><path d="M160-180v-341l-60 46q-10 8-22 6t-20-12q-8-10-6-22t12-20l96-73v-84q0-13 8.5-21.5T190-710q13 0 21.5 8.5T220-680v38l224-170q8-6 17-9.5t19-3.5q10 0 19 3.5t17 9.5l381 290q10 8 11.5 20t-6.5 22q-8 10-19.5 11.5T861-475l-61-46v341q0 25-17.5 42.5T740-120H525q-6 0-10.5-4.5T510-135v-175q0-13-8.5-21.5T480-340q-13 0-21.5 8.5T450-310v175q0 6-4.5 10.5T435-120H220q-25 0-42.5-17.5T160-180Zm35-580q-15 0-24.5-11t-4.5-24q11-34 40-54.5t64-20.5q14 0 26-7t18-20q5-9 12.5-16t18.5-7q15 0 24.5 11t4.5 24q-12 34-40.5 54.5T270-810q-14 0-25.5 7.5T226-783q-5 9-12.5 16t-18.5 7Z"/></g></symbol>
+
+  <!-- Leaf marker -->
+  <symbol id="i-leaf" viewBox="0 0 960 960"><g transform="translate(0,960)"><path d="M444-80q-42 0-78.5-8T298-112q32-119 87.5-230.5T535-529q-112 54-194.5 150T228-161q-4-4-7.5-7t-7.5-7q-45-45-69-103t-24-122q0-69 26-133t75-113q70-72 175-97t303-17q20 1 36.5 8.5T765-731q13 13 21 29.5t9 36.5q10 194-17 302t-99 180q-48 50-109 76.5T444-80Z"/></g></symbol>
+
+  <!-- Phone -->
+  <symbol id="i-phone" viewBox="0 0 960 960"><g transform="translate(0,960)"><path d="M795-120q-116 0-236.5-56T335-335Q232-438 176-558.5T120-795q0-19 13-32t32-13h140q14 0 24 10t14 25l27 126q2 14-.5 25.5T359-634L259-533q26 44 55 82t64 72q37 38 78 69.5t86 55.5l95-98q10-11 23-15t26-2l119 26q15 4 25 16t10 27v135q0 19-13 32t-32 13Z"/></g></symbol>
+
+  <!-- Chevron -->
+  <symbol id="i-chev" viewBox="0 0 960 960"><g transform="translate(0,960)"><path d="M530-481 353-658q-9-9-8.5-21t9.5-21q9-9 21.5-9t21.5 9l198 198q5 5 7 10t2 11q0 6-2 11t-7 10L396-261q-9 9-21 8.5t-21-9.5q-9-9-9-21.5t9-21.5l176-176Z"/></g></symbol>
+
+  <!-- Close -->
+  <symbol id="i-x" viewBox="0 0 960 960"><g transform="translate(0,960)"><path d="M480-438 270-228q-9 9-21 9t-21-9q-9-9-9-21t9-21l210-210-210-210q-9-9-9-21t9-21q9-9 21-9t21 9l210 210 210-210q9-9 21-9t21 9q9 9 9 21t-9 21L522-480l210 210q9 9 9 21t-9 21q-9 9-21 9t-21-9L480-438Z"/></g></symbol>
+
+  <!-- Confirmation -->
+  <symbol id="i-check" viewBox="0 0 960 960"><g transform="translate(0,960)"><path d="m421-389-98-98q-9-9-22-9t-23 10q-9 9-9 22t9 22l122 123q9 9 21 9t21-9l239-239q10-10 10-23t-10-23q-10-9-23.5-8.5T635-603L421-389Zm59 309q-82 0-155-31.5t-127.5-86Q143-252 111.5-325T80-480q0-83 31.5-156t86-127Q252-817 325-848.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 82-31.5 155T763-197.5q-54 54.5-127 86T480-80Z"/></g></symbol>
+
+</defs></svg>
+
+<script src="main.js" defer></script>
+</body>
+</html>
